@@ -49,8 +49,7 @@ jobs:
 
     - name: Criar Secret do Container Registry
       run: |
-        export KUBECONFIG=kubeconfig.yaml
-
+        export KUBECONFIG=kubeconfig.yaml        
         kubectl create secret docker-registry regcred \
           --docker-server=${{ env.REGISTRY }} \
           --docker-username=${{ secrets.MGC_REGISTRY_USER }} \
